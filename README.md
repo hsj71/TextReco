@@ -1,4 +1,4 @@
-# Tkinter Image Processing App
+# Tkinter Image Processing App | Text Extraction App
 
 A desktop GUI application built with Python and Tkinter that allows users to:
 - Load and display images or folders of images.
